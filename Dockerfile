@@ -33,4 +33,4 @@ RUN chmod +x /app/bin/start_server
 
 EXPOSE 8080
 
-CMD ["rebar3", "shell", "--eval", "application:ensure_all_started(auctions).", "--noshell"]
+CMD ["sh", "-c", "exec erl -pa _build/default/lib/*/ebin -noinput -eval 'application:ensure_all_started(auctions).'"]

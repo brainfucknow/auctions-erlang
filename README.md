@@ -27,6 +27,17 @@ The server will start on `http://localhost:8080`.
 rebar3 eunit
 ```
 
+## Docker
+
+Build and run the server in a container:
+
+```bash
+docker build -t auctions-erlang .
+docker run -p 8080:8080 auctions-erlang
+```
+
+The server will be available at `http://localhost:8080`.
+
 ## Project Structure
 
 - `src/` - Application source code
