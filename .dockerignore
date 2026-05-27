@@ -1,0 +1,7 @@
+_build/
+auction_store.dets
+.git/
+.github/
+.devcontainer/
+*.md
+.gitignore
